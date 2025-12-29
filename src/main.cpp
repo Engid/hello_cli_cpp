@@ -10,6 +10,13 @@ int main(int argc, char* argv[]) {
         for (int i = 1; i < argc; i++) {
             std::cout << "  [" << i << "] " << argv[i] << std::endl;
         }
+
+        
+        if (argv[1] == std::string_view("-p"))
+        {
+            std::cout << "you passed in the -p flag!" << std::endl;
+        }
+
     } else {
         std::cout << "Tip: Try running with arguments, like: hello_cli.exe world" << std::endl;
     }
